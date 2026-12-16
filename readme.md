@@ -7,7 +7,7 @@ A **neural networks** library for **JavaScript**!
 ### Install synapses
 
 ```
-npm i synapses@8.1.0-RC1
+npm i synapses@8.1.0
 ```
 
 ### Require the library
