@@ -28,8 +28,9 @@ jobs:
         with:
           node-version: '24'
           registry-url: 'https://registry.npmjs.org'
-          cache: npm
-          cache-dependency-path: '**/package-lock.json'
+          package-manager-cache: false
+      - name: Update npm
+        run: npm install -g npm@latest
       - name: Build Scala.js bundle
         run: sh sh-scripts/build-lib.sh
       - name: Run JS tests
@@ -44,8 +45,6 @@ jobs:
           fi
       - name: Publish to npm
         working-directory: synapses
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
         run: |
           VERSION="$(node -p "require('./package.json').version")"
           if [[ "$VERSION" == *-* ]]; then
