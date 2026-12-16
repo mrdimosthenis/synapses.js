@@ -9,7 +9,11 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "csv-parser": "^3.0.0",
-    "mocha": "^9.1.0"
+    "csv-parser": "^3.2.1",
+    "mocha": "^12.0.3"
+  },
+  "overrides": {
+    "glob": "^15.0.5",
+    "minimatch": "^11.0.13"
   }
 }

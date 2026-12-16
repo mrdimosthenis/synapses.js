@@ -3,6 +3,9 @@
   "version": "8.0.2",
   "description": "A neural networks library for JavaScript",
   "main": "src/index.js",
+  "scripts": {
+    "docs": "jsdoc -c ../jsdoc.json --destination ../docs --readme readme.md src/codec.js src/fun.js src/net.js src/stats.js"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/mrdimosthenis/synapses.js"
@@ -18,5 +21,8 @@
   "bugs": {
     "url": "https://github.com/mrdimosthenis/synapses.js/issues"
   },
-  "homepage": "https://github.com/mrdimosthenis/Synapses"
+  "homepage": "https://github.com/mrdimosthenis/Synapses",
+  "devDependencies": {
+    "jsdoc": "^4.0.5"
+  }
 }

@@ -80,7 +80,7 @@ class Net {
     }
 
     errors(inputValues, expectedOutput) {
-        return this.netJs.errors(inputValues, expectedOutput, false);
+        return this.netJs.errors(inputValues, expectedOutput);
     }
 
     /**

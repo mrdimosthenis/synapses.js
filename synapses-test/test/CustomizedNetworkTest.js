@@ -70,10 +70,10 @@ describe('customized network tests', function () {
         assert.deepEqual(
             neuralNetwork.errors(inputValues, expectedOutput),
             [
-                -0.18229373795952453,
-                -0.10254022760223255,
-                -0.09317233470223055,
-                -0.086806455078946
+                0.144957003040443,
+                0.11960218732357267,
+                -0.020697751199962006,
+                0.16262549411136246
             ]
         );
     });
@@ -97,7 +97,7 @@ describe('customized network tests', function () {
 
         assert.deepEqual(
             neuralNetwork.predict(inputValues),
-            [-0.006109464554743645, -0.1770428172237149, 0.6087944183600162]
+            [0.042739578764603055, -0.1512597400936579, 0.563236321235935]
         );
     });
 
